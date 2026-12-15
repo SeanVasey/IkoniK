@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- **Next.js 15.5.19 to 15.5.29.** Patch-level bump on the 15.5 line (lockfile plus the `next` range in `package.json`). 15.5.19 falls inside the affected range of 17 advisories published for `next` between July and November 2026; 15.5.29 is the latest 15.5 release and matches none of them. No code changes.
+
 ### Added
 
 - **Supabase keep-alive workflow.** `.github/workflows/keepalive.yml` pings the Supabase REST gateway twice a week (once the `KEEPALIVE_SUPABASE_URL` / `KEEPALIVE_SUPABASE_ANON_KEY` Actions secrets are set) so the free-tier project no longer auto-pauses after 7 idle days. A July 2026 outage traced to exactly this: the paused project's DNS record disappeared, so static pages kept returning 200 while sign-in and every protected route silently died. Diagnosis + restore steps documented in `docs/runbooks/supabase-setup.md` § Free-tier auto-pause and cross-linked from `deploy.md`.
