@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- **Next.js 15.5.29 to 15.5.31.** The December 15, 2026 Next.js security release (eight advisories, six high, two medium) ships for the 15.5 line as 15.5.31; there is no 15.5.30. Lockfile plus the `next` range in `package.json`; no code changes.
 - **Next.js 15.5.19 to 15.5.29.** Patch-level bump on the 15.5 line (lockfile plus the `next` range in `package.json`). 15.5.19 falls inside the affected range of 17 advisories published for `next` between July and November 2026; 15.5.29 is the latest 15.5 release and matches none of them. No code changes.
 
 ### Added
